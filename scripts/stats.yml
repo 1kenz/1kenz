@@ -1,0 +1,32 @@
+# Optional: move this file to .github/workflows/stats.yml to refresh the stats images every week.
+# Command: mkdir -p .github/workflows && git mv scripts/stats.yml .github/workflows/stats.yml
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: "17 4 * * 0"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_stats.py"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate the stats images
+        run: python3 scripts/generate_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit changes
+        run: |
+          git config user.name "Kenan"
+          git config user.email "1kenz@users.noreply.github.com"
+          git add assets/github-stats.svg assets/top-langs.svg
+          git diff --cached --quiet || { git commit -m "chore: refresh profile stats" && git push; }

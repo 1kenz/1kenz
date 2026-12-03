@@ -169,7 +169,7 @@
   <table border="0">
     <tr>
       <td align="center" width="50%">
-        <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=1kenz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=C9D1D9" alt="Kenan's GitHub Stats" width="100%" />
+        <img src="./assets/github-stats.svg" alt="Kenan's GitHub Stats" width="100%" />
       </td>
       <td align="center" width="50%">
         <img src="https://streak-stats.demolab.com/?user=1kenz&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=00F0FF&currStreakLabel=00F0FF" alt="Kenan's GitHub Streak" width="100%" />
@@ -177,7 +177,7 @@
     </tr>
     <tr>
       <td colspan="2" align="center">
-        <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=1kenz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9" alt="Top Languages" width="60%" />
+        <img src="./assets/top-langs.svg" alt="Top Languages" width="45%" />
       </td>
     </tr>
   </table>
